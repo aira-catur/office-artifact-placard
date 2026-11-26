@@ -27,6 +27,9 @@ CANDIDATES = [
     # Revision 3
     ("Ceremonial jaw of binding, enamelled steel, c. 2019 CE. It fastened paper offerings before their sacrifice to the Deadline. Gift of the Facilities Department.", 10, 10, 10, 10),
     ("Shrine of reheating, steel and glass, c. 2016 CE. It resurrected yesterday's lunch for thirty seconds, then betrayed it. Gift of the Break Room Elders.", 9, 9, 9, 8),
+    # Revision 4 (coordinator additions)
+    ("Throne of the open plan, mesh and piston, c. 2017 CE. Its five wheels carried the sitter nowhere for eight years. On permanent loan from Human Resources.", 10, 10, 9, 9),
+    ("Twin fangs of filing, paired steel, c. 2015 CE. They bit two holes in every offering so it could be bound and forgotten in order. Gift of the Archive.", 9, 10, 9, 9),
 ]
 
 
